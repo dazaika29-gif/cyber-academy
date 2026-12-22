@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная | CyberAudit Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark site-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Cyber<span>Audit</span> Academy</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Главная</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button"
+               data-bs-toggle="dropdown" aria-expanded="false">Направления аудита</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="audit.html">Все направления</a></li>
+              <li><a class="dropdown-item" href="audit.html#pentest">Тестирование на проникновение</a></li>
+              <li><a class="dropdown-item" href="audit.html#compliance">Аудит соответствия</a></li>
+              <li><a class="dropdown-item" href="audit.html#infra">Аудит инфраструктуры</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="courses.html">Курсы и сертификация</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="blog.html">Блог угроз</a>
+          </li>
+            <li class="nav-item ms-lg-3 my-2 my-lg-0">
+              <a class="btn btn-accent" href="apply.html">Заявка</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow-1">
+    <div id="heroCarousel" class="carousel slide hero" data-bs-ride="carousel">  <div class="carousel-indicators">    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Слайд 1"></button>    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Слайд 2"></button>    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Слайд 3"></button>  </div>  <div class="carousel-inner">    <div class="carousel-item active">
+          <div class="hero-slide hero-1">
+            <div class="container text-center">
+              <h1 class="display-5 fw-bold">Защищаем цифровой мир</h1>
+              <p class="lead">Обучение кибербезопасности от основ до аудита.</p>
+              <a class="btn btn-accent btn-lg" href="courses.html">Выбрать курс</a>
+            </div>
+          </div>
+        </div>    <div class="carousel-item">
+          <div class="hero-slide hero-2">
+            <div class="container text-center">
+              <h2 class="display-5 fw-bold">IT-аудит на практике</h2>
+              <p class="lead">Учимся находить слабые места раньше злоумышленников.</p>
+              <a class="btn btn-accent btn-lg" href="audit.html">Направления</a>
+            </div>
+          </div>
+        </div>    <div class="carousel-item">
+          <div class="hero-slide hero-3">
+            <div class="container text-center">
+              <h2 class="display-5 fw-bold">Следите за угрозами</h2>
+              <p class="lead">Разбираем популярные атаки и способы защиты.</p>
+              <a class="btn btn-accent btn-lg" href="blog.html">Читать блог</a>
+            </div>
+          </div>
+        </div>  </div>  <button class="carousel-control-prev d-none d-md-flex" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Назад</span>
+      </button>  <button class="carousel-control-next d-none d-md-flex" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Вперёд</span>
+      </button></div>
+    <section class="py-5">
+      <div class="container">
+        <h2 class="section-title">Академия в цифрах</h2>
+        <div class="row g-3 text-center">
+          <div class="col-6 col-lg-3">
+            <div class="stat p-3 h-100"><strong>4</strong><span>курса</span></div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat p-3 h-100"><strong>3</strong><span>уровня подготовки</span></div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat p-3 h-100"><strong>6</strong><span>направлений аудита</span></div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat p-3 h-100"><strong>100%</strong><span>онлайн-формат</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-5 bg-soft">
+      <div class="container">
+        <h2 class="section-title">Чему мы учим</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <span class="badge text-bg-primary align-self-start mb-3">Аудит</span>
+                <h3 class="card-title h5">IT-аудит</h3>
+                <p class="card-text">Проверка процессов, доступов и настроек информационных систем.</p>
+                <a class="btn btn-outline-primary mt-auto" href="audit.html">Подробнее</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <span class="badge text-bg-success align-self-start mb-3">Обучение</span>
+                <h3 class="card-title h5">Курсы</h3>
+                <p class="card-text">Программы для начинающих и практикующих специалистов.</p>
+                <a class="btn btn-outline-primary mt-auto" href="courses.html">Смотреть курсы</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <span class="badge text-bg-danger align-self-start mb-3">Угрозы</span>
+                <h3 class="card-title h5">Блог угроз</h3>
+                <p class="card-text">Фишинг, вымогатели и другие риски простым языком.</p>
+                <a class="btn btn-outline-primary mt-auto" href="blog.html">Читать</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer pt-5 pb-3">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-12 col-md-5">
+          <h2 class="h5">CyberAudit Academy</h2>
+          <p>Учебный проект академии кибербезопасности и IT-аудита.</p>
+        </div>
+        <nav class="col-6 col-md-3" aria-label="Меню в подвале">
+          <h2 class="h6">Разделы</h2>
+          <ul class="list-unstyled">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="audit.html">Направления аудита</a></li>
+          <li><a href="courses.html">Курсы и сертификация</a></li>
+          <li><a href="blog.html">Блог угроз</a></li>
+          <li><a href="apply.html">Заявка</a></li>
+          </ul>
+        </nav>
+        <div class="col-6 col-md-4">
+          <h2 class="h6">Контакты</h2>
+          <address class="mb-0">
+            <a href="mailto:info@cyber.com">info@cyber.com</a><br>
+            +996 990 292 008
+          </address>
+        </div>
+      </div>
+      <hr>
+      <p class="small text-center mb-0">Автор: Мусаева Нуркыял, группа ПОВТАС-3-24(9)</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
